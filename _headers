@@ -7,7 +7,6 @@
   Cross-Origin-Opener-Policy: same-origin
 
 /*.js
-  X-Robots-Tag: noindex
   Cache-Control: public, max-age=14400
 
 /*.ps1
