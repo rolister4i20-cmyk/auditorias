@@ -1,6 +1,29 @@
 /*
+  X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  X-Frame-Options: DENY
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; connect-src 'self' https://*.ngrok-free.dev https://*.ngrok-free.app; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:;
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Cross-Origin-Opener-Policy: same-origin
+
+/*.js
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=14400
+
+/*.ps1
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/*.csv
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/DataLab-*.json
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/paid_delivery_result.json
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
